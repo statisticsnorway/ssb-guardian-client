@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ssb-guardian-client
+  title: Guardian client (Python)
+  description: Python client library for retrieving Maskinporten access tokens from Maskinporten Guardian.
+  tags:
+    - python
+    - pypi
+    - maskinporten
+  annotations:
+    github.com/project-slug: statisticsnorway/ssb-guardian-client
+spec:
+  type: library
+  lifecycle: production
+  owner: dftjen-developers
+  system: maskinporten-guardian
+  dependsOn:
+    - component:maskinporten-guardian
